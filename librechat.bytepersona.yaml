@@ -1,0 +1,11 @@
+# ByteChat ↔ bytepersona.org OIDC integration — librechat.yaml snippet
+# Merge these settings into your existing librechat.yaml.
+
+version: 1.3.12
+
+registration:
+  # Show only the OIDC button; remove others you don't want to offer.
+  socialLogins: ['openid']
+  # Optional: restrict sign-up to users whose email comes from bytepersona.org
+  # allowedDomains:
+  #   - "bytepersona.org"
